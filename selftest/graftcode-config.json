@@ -1,0 +1,9 @@
+{
+  "configurations": {
+    "@graft/npm-game-engine": {
+      "runtime": "nodejs",
+      "host": "inmemory",
+      "modules": "../game-engine/dist/index.js"
+    }
+  }
+}

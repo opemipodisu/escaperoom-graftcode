@@ -1,0 +1,28 @@
+2026-11-24 00:00:03	Thread ID: 0x1f943e180	Error: Cannot load module: /Users/Apple/escape-room-demo/leaderboard/dist/index.js
+Error: Cannot find module '@graft/npm-game-engine'
+Require stack:
+- /Users/Apple/escape-room-demo/leaderboard/dist/engine.js
+- /Users/Apple/escape-room-demo/leaderboard/dist/leaderboard.js
+- /Users/Apple/escape-room-demo/leaderboard/dist/index.js
+- /Users/Apple/escape-room-demo/leaderboard/Binaries/Nodejs/dist/utils/Runtime.cjs
+- /Users/Apple/escape-room-demo/leaderboard/Binaries/Nodejs/dist/utils/nodejs/uuid/rng.cjs
+- /Users/Apple/escape-room-demo/leaderboard/Binaries/Nodejs/dist/utils/nodejs/uuid/v4.cjs
+- /Users/Apple/escape-room-demo/leaderboard/Binaries/Nodejs/dist/core/referenceCache/ReferencesCache.cjs
+- /Users/Apple/escape-room-demo/leaderboard/Binaries/Nodejs/dist/core/protocol/CommandSerializer.cjs
+- /Users/Apple/escape-room-demo/leaderboard/Binaries/Nodejs/dist/core/receiver/Receiver.cjs
+- /Users/Apple/escape-room-demo/leaderboard/Binaries/Nodejs/dist/core/receiver/ReceiverNative.cjs
+- /Users/Apple/escape-room-demo/leaderboard/Binaries/Nodejs/dist/core/receiver/noop.js
+LoadLibraryHandler.process() in /Users/Apple/escape-room-demo/leaderboard/Binaries/Nodejs/dist/core/handler/LoadLibraryHandler.cjs line 128
+LoadLibraryHandler.handleCommand() in /Users/Apple/escape-room-demo/leaderboard/Binaries/Nodejs/dist/core/handler/AbstractHandler.cjs line 44
+Handler.handleCommand() in /Users/Apple/escape-room-demo/leaderboard/Binaries/Nodejs/dist/core/handler/Handler.cjs line 163
+Interpreter.process() in /Users/Apple/escape-room-demo/leaderboard/Binaries/Nodejs/dist/core/interpreter/Interpreter.cjs line 105
+Receiver.sendCommand() in /Users/Apple/escape-room-demo/leaderboard/Binaries/Nodejs/dist/core/receiver/Receiver.cjs line 43
+ReceiverNative.sendCommand() in /Users/Apple/escape-room-demo/leaderboard/Binaries/Nodejs/dist/core/receiver/ReceiverNative.cjs line 31
+
+2026-11-24 00:01:14	Thread ID: 0x1f943e180	Error: Type not supported: undefined
+BVe.readObject() in /Users/Apple/escape-room-demo/leaderboard/GMA/nodejs/index.js line 1
+BVe.readCommand() in /Users/Apple/escape-room-demo/leaderboard/GMA/nodejs/index.js line 1
+BVe.readObject() in /Users/Apple/escape-room-demo/leaderboard/GMA/nodejs/index.js line 1
+BVe.deserialize() in /Users/Apple/escape-room-demo/leaderboard/GMA/nodejs/index.js line 1
+unknown.serializeFromByteArray() in /Users/Apple/escape-room-demo/leaderboard/GMA/nodejs/index.js line 1
+

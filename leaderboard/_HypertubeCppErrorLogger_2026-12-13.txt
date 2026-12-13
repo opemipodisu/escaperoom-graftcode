@@ -1,0 +1,7 @@
+2026-12-13 23:31:36	Thread ID: 0x1f943e180	Error: Type not supported: undefined
+BVe.readObject() in /Users/Apple/escape-room-demo/leaderboard/GMA/nodejs/index.js line 1
+BVe.readCommand() in /Users/Apple/escape-room-demo/leaderboard/GMA/nodejs/index.js line 1
+BVe.readObject() in /Users/Apple/escape-room-demo/leaderboard/GMA/nodejs/index.js line 1
+BVe.deserialize() in /Users/Apple/escape-room-demo/leaderboard/GMA/nodejs/index.js line 1
+unknown.serializeFromByteArray() in /Users/Apple/escape-room-demo/leaderboard/GMA/nodejs/index.js line 1
+
